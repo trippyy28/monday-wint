@@ -1,0 +1,35 @@
+.allReports{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.reportsList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.reportCard {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    background: #fff;
+}
+
+.reportHeader {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.zonesTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.zonesTable th, .zonesTable td {
+    border: 1px solid #ddd;
+}

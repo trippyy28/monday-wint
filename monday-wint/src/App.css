@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Tiny5&display=swap');
+
+.hi{
+  color: rgb(12, 72, 78);
+  display: flex;
+  justify-content:space-evenly;
+   font-family: "Tiny5", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+img{
+  border-radius: 60px;
+}
+.soulgame{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  direction: rtl;
+}
